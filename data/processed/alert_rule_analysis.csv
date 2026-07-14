@@ -1,0 +1,7 @@
+rule_name,total_alerts,confirmed_fraud,false_positives,pending_cases,fraud_loss_usd,alert_precision
+Composite Risk Score,6393,539,4239,1255,86453.1,0.08431096511809792
+E-commerce Velocity,3383,277,2267,665,26353.0,0.08187998817617499
+High-Value Cross-Border,309,30,191,76,34616.7,0.0970873786407767
+Repeated Login Attempts,3170,264,2062,677,52244.86,0.0832807570977918
+Untrusted Device,5179,311,3524,1060,45085.0,0.06005020274184206
+Unusual Transaction Amount,401,24,286,76,46298.07,0.059850374064837904

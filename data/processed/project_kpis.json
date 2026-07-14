@@ -1,0 +1,14 @@
+{
+  "total_transactions": 60000,
+  "total_transaction_value_usd": 12362525.2,
+  "alert_count": 18835,
+  "confirmed_fraud_cases": 1445,
+  "fraud_rate": 0.024083333333333335,
+  "fraud_loss_usd": 291050.73,
+  "recovered_amount_usd": 89127.91,
+  "recovery_rate": 0.30622809295135595,
+  "false_positive_rate": 0.8364834287235459,
+  "average_resolution_hours": 25.092708638360175,
+  "open_cases": 3809,
+  "verification_approval_rate": 0.48078947368421054
+}

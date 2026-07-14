@@ -1,0 +1,10 @@
+{
+  "highest_fraud_channel": "E-commerce",
+  "highest_fraud_channel_rate": 0.029467168998923574,
+  "highest_precision_rule": "High-Value Cross-Border",
+  "highest_precision_rule_rate": 0.0970873786407767,
+  "peak_loss_month": "2026-03",
+  "peak_loss_amount": 26349.3,
+  "highest_backlog_team": "Team Atlas",
+  "highest_backlog_rate": 0.2054866328848506
+}

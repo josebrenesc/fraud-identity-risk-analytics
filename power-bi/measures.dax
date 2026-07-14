@@ -1,0 +1,75 @@
+-- Core DAX measures
+
+Total Transactions =
+COUNTROWS(Transactions)
+
+Total Transaction Value =
+SUM(Transactions[amount_usd])
+
+Confirmed Fraud Cases =
+CALCULATE(
+    [Total Transactions],
+    Transactions[confirmed_fraud] = TRUE()
+)
+
+Fraud Rate =
+DIVIDE([Confirmed Fraud Cases], [Total Transactions], 0)
+
+Total Alerts =
+COUNTROWS(Fraud_Alerts)
+
+Confirmed Fraud Investigations =
+CALCULATE(
+    COUNTROWS(Investigations),
+    Investigations[investigation_outcome] = "Confirmed Fraud"
+)
+
+False Positive Investigations =
+CALCULATE(
+    COUNTROWS(Investigations),
+    Investigations[investigation_outcome] = "False Positive"
+)
+
+False Positive Rate =
+DIVIDE(
+    [False Positive Investigations],
+    CALCULATE(
+        COUNTROWS(Investigations),
+        Investigations[investigation_outcome] <> "Pending"
+    ),
+    0
+)
+
+Total Fraud Loss =
+SUM(Investigations[fraud_loss_usd])
+
+Recovered Amount =
+SUM(Investigations[recovered_amount_usd])
+
+Recovery Rate =
+DIVIDE([Recovered Amount], [Total Fraud Loss], 0)
+
+Average Resolution Hours =
+AVERAGEX(
+    FILTER(
+        Investigations,
+        Investigations[investigation_outcome] <> "Pending"
+    ),
+    Investigations[resolution_hours]
+)
+
+Open Cases =
+CALCULATE(
+    COUNTROWS(Investigations),
+    Investigations[investigation_outcome] = "Pending"
+)
+
+Verification Approval Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Identity_Verifications),
+        Identity_Verifications[decision] = "Approved"
+    ),
+    COUNTROWS(Identity_Verifications),
+    0
+)
