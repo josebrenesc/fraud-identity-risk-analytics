@@ -65,14 +65,13 @@ erDiagram
 
 ## Recommended order
 
-1. [`START_HERE.md`](START_HERE.md)
-2. [`documentation/BUSINESS_CASE.md`](documentation/BUSINESS_CASE.md)
+1. [`documentation/BUSINESS_CASE.md`](documentation/BUSINESS_CASE.md)
+2. [`documentation/EXECUTIVE_SUMMARY.md`](documentation/EXECUTIVE_SUMMARY.md)
 3. [`data_dictionary.md`](data_dictionary.md)
 4. [`sql/`](sql/)
 5. [`python/`](python/)
 6. [`excel/`](excel/)
 7. [`power-bi/`](power-bi/)
-8. [`documentation/INTERVIEW_GUIDE.md`](documentation/INTERVIEW_GUIDE.md)
 
 ## Run Python
 
